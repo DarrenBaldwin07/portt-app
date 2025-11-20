@@ -2,5 +2,5 @@
 Where developers form dream teams ⚡️
 
 ```javascript
-console.log('Welcome to portt-app!');
+console.log('Why do programmers prefer dark mode? Because light attracts bugs! 🐛💡');
 ```
